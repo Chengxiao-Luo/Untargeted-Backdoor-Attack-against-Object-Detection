@@ -1,3 +1,5 @@
+
+
 # Untargeted Backdoor Attack against Object Detection
 
 This is the official implementation of our paper [Untargeted Backdoor Attack against Object Detection](https://www.researchgate.net/publication/365298905_Untargeted_Backdoor_Attack_against_Object_Detection), accepted by the IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2023. This research project is developed based on Python 3 and Pytorch, created by [Chengxiao Luo](https://github.com/Chengxiao-Luo) and [Yiming Li](http://liyiming.tech/)
@@ -81,6 +83,7 @@ Train a backdoor model of Faster-RCNN:
 ```train
 CONFIG_FILE=configs/faster_rcnn/faster_rcnn_r50_fpn_1x_coco_poisoned_type=1_scale=0.1_rate=0.05_location=center.py
 WORK_DIR=logs/faster_rcnn/faster_rcnn_r50_fpn_1x_coco_poisoned_type=1_scale=0.1_rate=0.05_location=center
+SEED=0
 
 python tools/train.py ${CONFIG_FILE} --gpu-id 0 --work-dir ${WORK_DIR} --seed ${SEED} --auto-scale-lr 
 ```
